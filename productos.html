@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Café Andino | Productos</title>
+	<!-- BOOTSTRAP 5.0 CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<!-- ESTILOS PROPIOS -->
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+	<!-- NAVBAR -->
+	<header>
+		<nav class="navbar navbar-expand-lg navbar-dark navbar-cafe py-3">
+			<div class="container">
+				<a class="navbar-brand fw-bold" href="index.html">Café Andino</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuProductos" aria-controls="menuProductos" aria-expanded="false" aria-label="Menú">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="menuProductos">
+					<ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+						<li class="nav-item">
+							<a class="nav-link" href="index.html">Inicio</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="procesos.html">Procesos</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link active" aria-current="page" href="productos.html">Productos</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="contacto.html">Contacto</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<!-- PORTADA CON FONDO -->
+		<section class="py-5 text-white border-bottom" style="background: linear-gradient(rgba(43, 23, 14, 0.72), rgba(43, 23, 14, 0.72)), url('img/portada-productos.jpg') center/cover no-repeat;">
+			<div class="container py-4">
+				<h1 class="mb-3">Catálogo de Café Andino</h1>
+				<p class="lead mb-0">Granos y presentaciones seleccionadas para consumo diario, cafeterías y negocios.</p>
+			</div>
+		</section>
+
+		<!-- CATALOGO DE 6 PRODUCTOS -->
+		<section class="py-5">
+			<div class="container">
+				<div class="row g-4">
+					<!-- PRODUCTO 1 -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="card card-cafe h-100">
+							<img src="img/producto1.png" class="card-img-top img-fluid" alt="Café Andino Altura Grano 500g" style="height: 200px; object-fit: cover;">
+							<div class="card-body d-flex flex-column">
+								<span class="small fw-bold mb-1">Presentación: Bolsa 500 g · Grano entero</span>
+								<h2 class="h5 card-title">Altura Clásico</h2>
+								<p class="card-text">Notas a chocolate de leche, caña y acidez suave ideal para espresso y cafetera italiana.</p>
+								<a href="contacto.html" class="btn btn-dorado mt-auto">Cotizar</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- PRODUCTO 2 -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="card card-cafe h-100">
+							<img src="img/producto2.png" class="card-img-top img-fluid" alt="Café Andino Tueste Medio Molido 500g" style="height: 200px; object-fit: cover;">
+							<div class="card-body d-flex flex-column">
+								<span class="small fw-bold mb-1">Presentación: Bolsa 500 g · Molido medio</span>
+								<h2 class="h5 card-title">Reserva de Cumbre</h2>
+								<p class="card-text">Perfil balanceado con toque frutal y cuerpo redondo, listo para prensa francesa o filtro.</p>
+								<a href="contacto.html" class="btn btn-dorado mt-auto">Cotizar</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- PRODUCTO 3 -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="card card-cafe h-100">
+							<img src="img/producto3.jpg" class="card-img-top img-fluid" alt="Café Andino Tueste Oscuro 1kg" style="height: 200px; object-fit: cover;">
+							<div class="card-body d-flex flex-column">
+								<span class="small fw-bold mb-1">Presentación: Bolsa 1 kg · Grano entero</span>
+								<h2 class="h5 card-title">Intenso Andino</h2>
+								<p class="card-text">Tueste más marcado con cacao amargo y buena crema, pensado para barras de alto movimiento.</p>
+								<a href="contacto.html" class="btn btn-dorado mt-auto">Cotizar</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- PRODUCTO 4 -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="card card-cafe h-100">
+							<img src="img/producto4.jpg" class="card-img-top img-fluid" alt="Café Andino Orgánico 250g" style="height: 200px; object-fit: cover;">
+							<div class="card-body d-flex flex-column">
+								<span class="small fw-bold mb-1">Presentación: Bolsa 250 g · Grano o molido</span>
+								<h2 class="h5 card-title">Sierra Dulce</h2>
+								<p class="card-text">Cultivo en parcela de sombra con dulzor a panela y final limpio en taza.</p>
+								<a href="contacto.html" class="btn btn-dorado mt-auto">Cotizar</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- PRODUCTO 5 -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="card card-cafe h-100">
+							<img src="img/producto5.jpg" class="card-img-top img-fluid" alt="Café Andino Formato Oficina 2.5kg" style="height: 200px; object-fit: cover;">
+							<div class="card-body d-flex flex-column">
+								<span class="small fw-bold mb-1">Presentación: Saco 2.5 kg · Grano entero</span>
+								<h2 class="h5 card-title">Formato Oficina y Equipo</h2>
+								<p class="card-text">Rendimiento práctico para máquinas automáticas y espacios de trabajo diarios.</p>
+								<a href="contacto.html" class="btn btn-dorado mt-auto">Cotizar</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- PRODUCTO 6 -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="card card-cafe h-100">
+							<img src="img/producto6.webp" class="card-img-top img-fluid" alt="Café Andino Edición Especial Lote Corto" style="height: 200px; object-fit: cover;">
+							<div class="card-body d-flex flex-column">
+								<span class="small fw-bold mb-1">Presentación: Bolsa 340 g · Lote limitado</span>
+								<h2 class="h5 card-title">Cosecha Especial</h2>
+								<p class="card-text">Selección de altura con notas florales, caramelo suave y aroma prolongado.</p>
+								<a href="contacto.html" class="btn btn-dorado mt-auto">Cotizar</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- LLAMADO A MUESTRAS -->
+		<section class="py-5 text-center border-top">
+			<div class="container">
+				<h2 class="mb-3">¿Quieres probar antes de comprar por volumen?</h2>
+				<p class="mb-4">Solicita muestras de nuestros perfiles para evaluar sabor, aroma y rendimiento en tu negocio.</p>
+				<a href="contacto.html" class="btn btn-dorado btn-lg">Solicitar muestras</a>
+			</div>
+		</section>
+	</main>
+
+	<!-- FOOTER Y CONTACTO -->
+	<footer id="contacto" class="footer-cafe py-5">
+		<div class="container">
+			<div class="row g-4">
+				<div class="col-12 col-md-6">
+					<h3 class="h5">Café Andino</h3>
+					<p class="mb-1">Tradición cafetalera de altura en cada taza.</p>
+					<p class="small mb-0">Proyecto PA4 · Diseño y Desarrollo Web</p>
+				</div>
+				<div class="col-12 col-md-6">
+					<h3 class="h5">Contacto</h3>
+					<p class="mb-1">Correo: ventas@cafeandino.pe</p>
+					<p class="mb-1">Teléfono: +51 999 123 456</p>
+					<p class="mb-0">Horario de atención: Lun - Sáb, 8:00 a.m. - 6:00 p.m.</p>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- BOOTSTRAP 5.0 JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

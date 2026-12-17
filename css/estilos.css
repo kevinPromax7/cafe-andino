@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+	--cafe-oscuro: #5f4706;
+	--cafe-medio: #6d4128;
+	--crema-fondo: #f9f4ee;
+	--crema-tarjeta: #ffffff;
+	--dorado: #c8963e;
+	--dorado-hover: #a87b2d;
+	--texto-oscuro: #2b1010;
+	--borde-suave: #e2d5c5;
+}
+
+/* ESTILOS GENERALES Y TIPOGRAFIA */
+body {
+	background-color: var(--crema-fondo);
+	color: var(--texto-oscuro);
+	font-family: 'Poppins', sans-serif;
+	overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+	font-family: 'Playfair Display', serif;
+	color: var(--cafe-oscuro);
+}
+
+section.text-white h1 {
+	color: #ffffff;
+}
+
+/* NAVBAR Y FOOTER */
+.navbar-cafe,
+.footer-cafe {
+	background-color: var(--cafe-oscuro);
+	color: var(--crema-fondo);
+}
+
+.navbar-cafe .navbar-brand,
+.footer-cafe h3 {
+	color: var(--crema-fondo);
+}
+
+.navbar-cafe .nav-link {
+	color: rgba(249, 244, 238, 0.85);
+}
+
+.navbar-cafe .nav-link:hover,
+.navbar-cafe .nav-link.active {
+	color: var(--dorado);
+	font-weight: 600;
+}
+
+/* BOTONES */
+.btn-dorado {
+	background-color: var(--dorado);
+	border-color: var(--dorado);
+	color: var(--cafe-oscuro);
+	font-weight: 600;
+}
+
+.btn-dorado:hover,
+.btn-dorado:focus {
+	background-color: var(--dorado-hover);
+	border-color: var(--dorado-hover);
+	color: #ffffff;
+}
+
+/* TARJETAS */
+.card-cafe {
+	background-color: var(--crema-tarjeta);
+	border: 1px solid var(--borde-suave);
+	border-radius: 0.75rem;
+	box-shadow: 0 4px 14px rgba(59, 35, 22, 0.08);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-cafe:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 20px rgba(59, 35, 22, 0.14);
+}
+
+/* FOCO VISIBLE PARA TECLADO */
+a:focus-visible,
+button:focus-visible {
+	outline: 3px solid var(--dorado);
+	outline-offset: 2px;
+}
